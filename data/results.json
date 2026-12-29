@@ -14,6 +14,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "00c9c853-aa13-42d1-8a3e-5571c3460840": {
+   "awayMp": "da785e97-f8b6-429c-8ee3-20fce1a6b93e",
+   "awayScore": 76,
+   "date": "2026-12-28",
+   "forfeit": false,
+   "gameId": "nh26-0061",
+   "homeMp": "af89ce93-9a06-4635-a712-148572edbbac",
+   "homeScore": 68,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "0323b7c9-37ca-471d-bfb0-0bb6acdf9643": {
    "awayMp": "c4555a1a-5809-4dc4-b38a-3569ed7ab9ae",
    "awayScore": 57,
@@ -1093,6 +1106,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "86844199-957e-433a-a307-ef7b74200fb7": {
+   "awayMp": "bf68c27f-9796-4c01-a333-2f6c5b6784b4",
+   "awayScore": 35,
+   "date": "2026-12-28",
+   "forfeit": false,
+   "homeMp": "47ff8c89-c1b9-4df6-ab43-44a5b055a7c2",
+   "homeScore": 62,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "895adaa2-e4b7-4bb2-b1a3-56838865e388": {
    "awayMp": "f49db704-3f15-475a-ad19-605b36794cca",
